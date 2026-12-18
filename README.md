@@ -4,13 +4,13 @@
 
 当前版本可独立运行于内网或外网环境，尚未接入公安数字证书系统，也尚未对接公安网内的鉴定文书开具流程；鉴定书由公安网内文书流程开具。相关能力计划在进入内网开发阶段后补齐。
 
-> AI 辅助初筛为实验性能力，最终判断由鉴定人完成。AI 起草内容不构成鉴定意见。本软件不提供 AI 参与正式鉴定的流程；正式鉴定使用纯人工任务。
+> 本软件是**纯人工鉴定流程**的过程管理与留痕工具：初筛、审核、最终确认均由鉴定人完成，正式鉴定使用纯人工任务。AI 辅助初筛为可选实验分支，不构成鉴定程序记录，AI 起草内容不构成鉴定意见。
 
 [![FFmpeg](https://img.shields.io/badge/FFmpeg-frame%20extraction-007808?logo=ffmpeg&logoColor=white)](#功能一览)
-[![AI Assisted](https://img.shields.io/badge/AI%20assisted-experimental-orange)](docs/USAGE.md)
 [![Double Review](https://img.shields.io/badge/double%20review-enabled-blue)](#双人三环节规则)
 [![Handover Package](https://img.shields.io/badge/handover-package-blue)](#双人鉴定与鉴定数据包移交)
 [![Excel Index](https://img.shields.io/badge/Excel-structured%20index-217346?logo=microsoft-excel&logoColor=white)](docs/USAGE.md)
+[![AI Assisted](https://img.shields.io/badge/AI%20assisted-experimental-orange)](docs/USAGE.md)
 
 | 控制台 | 抽帧/AI初筛 | 视频梳理 |
 |---|---|---|
@@ -39,7 +39,7 @@
 本节规则适用于**纯人工任务**。AI 辅助任务流程不同，见「AI 辅助初筛」。
 
 - **初筛、审核可按参与人数启用 N 个账号**，各筛各的、各审各的。接入数字证书后，账号/权限由本单位证书与权限体系开通。
-- **审核只列非本人初筛的条目**，不能自审自；本人初筛的条目不能进入本人审核列表。
+- **审核只列非本人初筛的条目**，不能自审自审；本人初筛的条目不能进入本人审核列表。
 - **最终确认由两名签字人同时登录、各输一次密码解锁**；当前外网版签字人从已创建账号中选择，接入证书后由证书与权限体系确认。
 - 签字人应为本单位具备鉴定资格的人员，资格与回避要求按本单位制度执行；软件不核验鉴定人资格，资格与授权由使用单位在账号管理与任务分派/权限开通环节负责。
 - 每条物品一条记录，初筛人、审核人、确认人、时间、依据写入最终 Excel（26 列）和鉴定数据包。
